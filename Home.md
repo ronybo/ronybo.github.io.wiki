@@ -1,10 +1,10 @@
-# content
-* [profile](#profile)
+# home
+* [home](#home)
 ```java
 public class Test{
     public static void main(String[] args){
-        System.out.println("Hello world!");
+        System.out.println("home");
     }
 }
 ```
-# profile
+# home
